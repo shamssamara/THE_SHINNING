@@ -1,0 +1,4 @@
+$adb = "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
+
+& $adb devices
+& $adb shell settings put global http_proxy :0
